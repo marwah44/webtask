@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hero Section with Navbar & Stats</title>
+  
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet"/>
+  <style>
+
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      line-height: 1.5;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* ========== Navbar ========== */
+    .navbar {
+      background-color: #f9c265;
+      padding: 1rem 5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .navbar-left {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .navbar-left a {
+      color: #22223B;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .navbar-left a:hover {
+      color: #000;
+    }
+
+    .navbar-center {
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: #22223B;
+    }
+
+    .nav-buttons {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-buttons .login {
+      background: transparent;
+      border: none;
+      color: #000000;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .nav-buttons .signup {
+      padding: 0.5rem 1.2rem;
+      background: #000000;
+      color: white;
+      border: none;
+      border-radius: 25px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .nav-buttons .signup:hover {
+      background: #2b2a2a;
+    }
+
+    /* ========== Hero Section ========== */
+    .hero {
+      background-color: #f9c265;
+      padding: 3rem 1rem 0 1rem;
+    ;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .hero-text {
+      flex: 1 1 300px;
+    }
+
+    .hero-text h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      line-height: 1.2;
+      color: #000;
+    }
+
+    .highlight {
+      font-family: 'Amiri', serif;
+      font-style: italic;
+      color: #FFCA64;
+      background: #000;
+      margin: 0 0.4rem;
+      padding: 0.5rem 1rem;
+      border-radius: 25px ;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .hero-text p {
+      margin: 1.2rem 0;
+      font-size: 1rem;
+      color: #444;
+      max-width: 400px;
+    }
+
+    .enroll-button {
+      display: inline-block;
+      padding: 0.8rem 1.5rem;
+      background-color: #FFCA64;
+      color: #000;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 2px solid #000;
+      transition: 0.3s;
+    }
+
+    .enroll-button:hover {
+      background-color: #22223B;
+      color: #fff;
+    }
+
+    .hero-image-section {
+  background-color: #f9c265; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 0 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  z-index: 1;
+}
+
+.image-wrapper img {
+  width: 480px;
+  max-width: 90vw;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+    .hero-blog {
+      flex: 1 1 300px;
+      max-width: 350px;
+      color: #22223B;
+      font-size: 1rem;
+    }
+
+    .hero-blog p {
+      margin-bottom: 1.2rem;
+    }
+
+    /* ========== Stats Section ========== */
+    .stats {
+      background: #fff;
+      padding: 2rem 1rem;
+    }
+
+    .stats-container {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .stats-container div {
+      text-align: center;
+    }
+    .line {
+      width: 30px;
+    color: #f4b93e;
+    
+      margin: 0 auto;
+    }
+
+    .stats-container strong {
+      display: block;
+      font-size: 1.5rem;
+      color: #22223B;
+    }
+
+    .stats-container span {
+      font-size: 0.95rem;
+      color: #22223B;
+      opacity: 0.7;
+    }
+
+.about {
+  background-color: #fdf6e4;
+  padding: 3rem 1rem;
+}
+
+.about-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.about-image {
+  flex: 1 1 400px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1 1 500px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.about-text .highlight {
+  color: #000;
+  background: #f9c265;
+  padding: 0 0.4rem 0 0.2rem;
+  border: #000 1px solid;
+  text-align: center;
+  justify-content: center;
+  border-radius: 25px;
+}
+
+.about-text p {
+  display: block;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  text-align: centers;
+  text-transform: capitalize;
+}
+.contain{
+   background: #fdf8f3;
+  padding: 3rem 1rem;
+
+}
+.top{
+  display: flex;
+  gap: 4rem;
+  justify-content: center;
+  align-items: stretch;
+  margin-bottom: 2rem;
+  } 
+  .features-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: stretch;
+  margin-bottom: 2rem;
+}
+
+.features-intro {
+  background: #000;
+  color: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  flex: 1 1 320px;
+  max-width: 500px;
+}
+
+.features-intro h2 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.features-intro h2 span {
+  color: #f4b93e;
+  font-weight: 600;
+}
+
+.features-intro button {
+  margin-top: 20px;
+  background: #f4b93e;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  text-align:  left;
+}
+.feature-box:hover {
+  transform: translateY(-5px);
+}
+
+ .myicon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 15px;
+  
+}
+
+.feature-box h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.feature-box p {
+  font-size: 13px;
+  color: #333;
+  text-align: left;
+}
+.popular-section {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  
+}
+.popular-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+
+.popular-section h2 span {
+  font-family: 'Amiri', serif;
+  color: #f0b136;
+  border: #f0b136 1px solid;
+  border-radius: 25px;
+  padding: 0.2rem 0.6rem;
+}
+
+.courses {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.course-card {
+  background-color: #fff;
+  color: #000000;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: left;
+}
+.course-card h4 {
+  box-sizing: border-box;
+  padding-top: 10px;
+  margin-bottom: 10px;
+}
+ .rate {
+justify-content: space-between;
+display: flex;
+}
+ .rate strong {
+  font-size: 0.8rem;
+  color: #000;}
+     
+  .rate span{
+    font-size: 0.8rem;
+      color: #22223B;
+      opacity: 0.7; 
+  }
+  
+.clock {
+  width: 15px;
+  height: 20px;
+  margin-left: 40px;
+  color: #f0b136;
+}
+.course-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.course-card button {
+  background-color: #ffffff;
+  color: #000;
+  padding: 10px 15px;
+  border: black 1px solid;
+  border-radius: 25px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+.course-card button:hover {
+  background-color: #f0b136;
+  
+}
+.easy-start {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.easy-start .text {
+  max-width: 500px;
+  word-wrap: break-word;
+  
+}
+.easy-start .text h2 {
+   max-width: 500px;
+  word-wrap: break-word;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+ .text h2 .hili {
+  
+
+  
+  color: #f0b136;
+
+ font-family: 'Amiri', serif;
+ padding: 0.2rem;
+
+   
+}
+.easy-start .text p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+.easy-start .text ul {
+  margin-top: 15px;
+  list-style: none;
+}
+
+.easy-start .text ul li::before {
+  content: '✔';
+  margin-right: 8px;
+  color: #f0b136;
+}
+
+.easy-start img {
+  width: 300px;
+  border-radius: 20px;
+}
+ .yellow-section {
+    background-color: #f9c265;
+    border-radius: 20px;
+    padding: 3rem 2rem;
+    max-width: 900px;
+    max-height: 295px;
+    margin: 3rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 0%;
+  }
+  .yellow-section img {
+    max-width: 300px;
+    border-radius: 10px;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    
+  }
+  .leftside{
+    box-sizing: border-box; 
+    
+  }
+   .leftside h3 {
+     box-sizing: border-box;
+   
+    font-size: 1.8rem;
+    color: #000000;
+  }
+  .leftside h3 span {
+    font-family: 'Amiri', serif;
+    
+    
+  }
+  .leftside p {
+    box-sizing: border-box;
+    padding-top: 0.1rem;
+    
+    max-width: 400px;
+    word-wrap: break-word;
+    font-size: 1rem;
+    color: #000000;
+    text-align: left;
+    text-transform: capitalize;
+   
+  }
+  
+  .order-btn {
+    background: #000;
+    color: #f9c265;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+  }
+  .mobile-section {
+    background-color: #fdf6e4;
+    text-align: center;
+    padding: 3rem 1rem;
+  }
+  .mobile-section h2 {
+    font-size: 2rem;
+  }
+  .mobile-section span {
+    border: #000 1px solid;
+    font-family: 'Amiri', serif;
+    background-color: #FFCA64;
+    border-radius: 25px;
+    padding: 0.2rem 0.6rem;
+    font-style: italic;
+  }
+  .mobile-buttons img {
+    width: 140px;
+    margin: 1rem 0.5rem;
+  }
+ 
+.black-section {
+  
+  background-color: #000;
+  color: #fff;
+   border-radius: 20px;
+  padding: 2rem 3rem;
+  display: flex;
+   max-width: 1000px;
+    margin: 3rem auto;
+    
+  justify-content: space-between;
+   
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 0%;
+}
+
+
+
+.left-text {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+}
+.logo2 {
+  
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+.left-text p {
+  max-width: 300px;
+  word-wrap: break-word;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #ccc; 
+  font-size: 0.85rem;
+}
+
+.boot {
+  margin-top: auto;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  color: #ccc;
+
+}
+
+.right-text {
+  flex: 1 1 300px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: #fff;
+  font-weight: 200;
+  padding: 0.2rem ;
+  text-align: left;
+}
+
+td {
+  color: #ccc; 
+  padding: 0.2rem ;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+
+table, th, td {
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .easy-start {
+    flex-direction: column;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text, .about-image {
+    max-width: 100%;
+  }
+}
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text, .hero-image, .hero-blog {
+        max-width: 100%;
+      }
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .navbar-left, .nav-buttons {
+        justify-content: center;
+      }
+    }
+   
+@media (max-width: 1100px) {
+  .hero-container,
+  .about-container,
+  .top,
+  .features-bottom,
+  .courses,
+  .yellow-section,
+  .black-section {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 2rem !important;
+    text-align: center;
+  }
+  .hero-text,
+  .hero-blog,
+  .about-text,
+  .about-image,
+  .leftside,
+  .left-text,
+  .right-text {
+    max-width: 100% !important;
+    width: 100% !important;
+    text-align: center !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .feature-box,
+  .features-intro {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .image-wrapper img,
+  .about-image img,
+  .easy-start img,
+  .yellow-section img {
+    max-width: 90vw !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+  .navbar {
+    flex-direction: column;
+    padding: 1rem 1rem;
+    gap: 1rem;
+  }
+  .navbar-left, .nav-buttons {
+    justify-content: center;
+    width: 100%;
+  }
+  .navbar-center {
+    margin: 1rem 0;
+  }
+  .mobile-buttons img {
+    width: 120px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 2rem 0.5rem 0 0.5rem;
+  }
+  .about,
+  .contain,
+  .mobile-section,
+  .popular-section,
+  .yellow-section,
+  .black-section {
+    padding: 1.2rem 0.2rem !important;
+  }
+  .hero-text h1,
+  .about-text h2,
+  .features-intro h2,
+  .popular-section h2,
+  .easy-start .text h2,
+  .yellow-section h3,
+  .mobile-section h2 {
+    font-size: 1.2rem !important;
+  }
+  .feature-box,
+  .features-intro,
+  .course-card {
+    width: 100% !important;
+    min-width: unset !important;
+    max-width: 100% !important;
+  }
+  .courses {
+    flex-direction: column !important;
+    gap: 1rem !important;
+  }
+  .easy-start {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+  .yellow-section {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+    max-width: 100vw !important;
+    padding: 1.5rem 0.5rem !important;
+  }
+  .black-section {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+    padding: 1.5rem 0.5rem !important;
+  }
+  .left-text, .right-text {
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+  }
+  .mobile-buttons img {
+    width: 100px !important;
+  }
+  .stats-container {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+}
+
+/* تصغير الخطوط للعناوين والنصوص في الشاشات الصغيرة جدا */
+@media (max-width: 500px) {
+  .hero-text h1,
+  .about-text h2,
+  .features-intro h2,
+  .popular-section h2,
+  .easy-start .text h2,
+  .yellow-section h3,
+  .mobile-section h2 {
+    font-size: 1rem !important;
+  }
+  .enroll-button,
+  .order-btn,
+  .nav-buttons .signup {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.95rem !important;
+  }
+}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-left">
+      <a href="#">Home</a>
+      <a href="#">Blog</a>
+      <a href="#">Course</a>
+    </div>
+    <div class="navbar-center">
+      <div class="logo">MÖNAC</div>
+    </div>
+    <div class="nav-buttons">
+      <button class="login">Log In</button>
+      <button class="signup">Sign Up</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <!-- Left Text -->
+      <div class="hero-text">
+        <h1>Improve your <br> <span class="highlight">Skills</span>Faster</h1>
+      </div>
+
+ 
+
+      <!-- Right Blog -->
+      <div class="hero-blog">
+        <p>Speed Up The Skill Acquisition Process By Finding Unlimited Courses That Matches Your Niche.</p>
+        <a href="#" class="enroll-button">Enroll Now →</a>
+      </div>
+    </div>
+  </section>
+  <section class="hero-image-section">
+  <div class="image-wrapper">
+    <img src="photo_5794152470375682222_x.jpg" alt="Hero Divider Image">
+  </div>
+</section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="stats-container">
+      <div>
+        <strong>4.5</strong>
+        <span>80K Reviews</span>
+      </div>
+      <div>
+       <svg class="line" viewBox="0 0 24 24" fill="#f4b93e" xmlns="http://www.w3.org/2000/svg" stroke="#f4b93e" transform="rotate(0)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="Interface / Line_M"> <path id="Vector" d="M12 17V7" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g> </g></svg>
+       </div>
+      <div>
+        <strong>30M</strong>
+        <span>Enrollments</span>
+      </div>
+      <div>
+       <svg class="line" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#f4b93e" transform="rotate(0)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="Interface / Line_M"> <path id="Vector" d="M12 17V7" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g> </g></svg>
+       </div>
+      <div>
+
+        <strong>2M+</strong>
+        <span>Learners</span>
+      </div>
+      <div>
+       <svg class="line" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#f4b93e" transform="rotate(0)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="Interface / Line_M"> <path id="Vector" d="M12 17V7" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g> </g></svg>
+       </div>
+      <div>
+        <strong>1k+</strong>
+        <span>Popular Courses</span>
+      </div>
+    </div>
+  </section>
+  <!-- About Section -->
+<section class="about">
+  <div class="about-container">
+    <!-- Left Image -->
+    <div class="about-image">
+      <img src="photo_5794152470375682312_x.jpg" alt="education image" />
+    </div>
+
+    <!-- Right Text -->
+    <div class="about-text">
+      <h2>We provide <br> <span class="highlight">Smart</span> online<br> education</h2>
+      <p>
+        Our Courses comes with Assigned Projects, <br> Direct interactons With Mentors,Relevent <br> Resources and Tools That Help you Drive <br> Into In-Depth Learning From Anywhere.
+      </p>
+    </div>
+  </div>
+</section>
+<section class="contain">
+   <div class="top">
+  <div class="features-intro">
+      <h2>Our <span>Features</span><br>Special For you</h2>
+      <button>See All Features →</button>
+    </div>
+    <div class="feature-box">
+    <svg class="myicon" fill="#000000" height="200px" width="200px" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 297 297" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path d="M148.5,69.022H44.969c-5.775,0-10.458,4.683-10.458,10.458c0,5.774,4.683,10.457,10.458,10.457H148.5 c5.775,0,10.458-4.683,10.458-10.457C158.958,73.704,154.275,69.022,148.5,69.022z"></path> <path d="M148.5,103.532H44.969c-5.775,0-10.458,4.682-10.458,10.457c0,5.775,4.683,10.458,10.458,10.458H148.5 c5.775,0,10.458-4.683,10.458-10.458C158.958,108.214,154.275,103.532,148.5,103.532z"></path> <path d="M148.5,138.041H44.969c-5.775,0-10.458,4.683-10.458,10.458c0,5.775,4.683,10.458,10.458,10.458H148.5 c5.775,0,10.458-4.683,10.458-10.458C158.958,142.724,154.275,138.041,148.5,138.041z"></path> <path d="M270.855,17.255H26.144C11.728,17.255,0,28.983,0,43.399v175.69c0,14.416,11.728,26.145,26.144,26.145h155.036v24.054 c0,3.857,2.123,7.4,5.522,9.22c3.401,1.823,7.529,1.62,10.735-0.518l20.083-13.388l20.082,13.388 c1.749,1.167,3.773,1.757,5.802,1.757c1.691,0,3.388-0.41,4.934-1.238c3.399-1.819,5.522-5.363,5.522-9.22v-24.054h16.994 c14.416,0,26.145-11.729,26.145-26.145V43.399C297,28.983,285.271,17.255,270.855,17.255z M217.521,193.59 c-15.281,0-27.714-12.487-27.714-27.835c0-15.347,12.433-27.834,27.714-27.834c15.281,0,27.713,12.487,27.713,27.834 C245.234,181.103,232.803,193.59,217.521,193.59z M223.322,243.329c-1.757-1.171-3.779-1.756-5.801-1.756 c-2.022,0-4.045,0.585-5.801,1.756l-9.625,6.416v-37.769c4.851,1.632,10.034,2.528,15.426,2.528c5.391,0,10.575-0.896,15.425-2.528 v37.769L223.322,243.329z M276.085,219.088c0,2.834-2.396,5.229-5.23,5.229h-16.994V198.1c7.637-8.612,12.288-19.94,12.288-32.345 c0-26.88-21.814-48.75-48.628-48.75c-26.814,0-48.629,21.87-48.629,48.75c0,12.404,4.651,23.732,12.288,32.345v26.217H26.144 c-2.834,0-5.229-2.395-5.229-5.229V43.399c0-2.834,2.395-5.229,5.229-5.229h244.711c2.834,0,5.23,2.395,5.23,5.229V219.088z"></path> </g> </g></svg>
+  <h3>Get Certificate</h3>
+  <p>Add Value To Your Certificates And Increase Your Chances Of Getting Hired In Your Dream Job.</p>
+</div>
+
+  </div> 
+  
+
+    <div class="features-bottom">
+    <div class="feature-box">
+    <svg class="myicon" fill="#000000" height="200px" width="200px" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 489.38 489.38" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g id="XMLID_129_"> <path id="XMLID_134_" d="M473.725,5.656H213.576c-8.655,0-15.655,7.022-15.655,15.664v110.484l11.319-13.234 c5.375-6.292,12.461-10.172,19.992-11.793V36.978h228.836v204.531H229.233v-34.238l-7.05,8.244 c-6.161,7.189-14.858,11.65-24.262,12.529v29.124c0,8.642,7,15.655,15.655,15.655h84.489L255.141,467.7 c-1.923,8.739,3.6,17.382,12.346,19.31c8.667,1.904,17.382-3.601,19.287-12.331l44.457-201.855h25.844l44.457,201.855 c1.666,7.557,8.369,12.714,15.803,12.705c1.154,0,2.334-0.117,3.502-0.374c8.746-1.928,14.268-10.57,12.328-19.31l-42.92-194.877 h83.481c8.647,0,15.655-7.013,15.655-15.655V21.32C489.38,12.678,482.372,5.656,473.725,5.656z"></path> <path id="XMLID_132_" d="M349.368,97.116c-1.234-3.11-4.732-4.637-7.84-3.406l-92.234,32.555 c-8.465-6.554-20.678-5.383-27.737,2.827l-29.267,34.178l-25.951-22.245c0.171,1.837,0.56,3.622,0.56,5.507v48.291l14.438,12.371 c8.568,7.338,21.385,6.204,28.549-2.198l34.842-40.743l28.1-16.439l73.951-43.267C349.336,103.073,350.469,99.923,349.368,97.116z"></path> <path id="XMLID_131_" d="M109.928,105.776H92.547c-13.308,0-25.01,6.468-32.448,16.327l-53.352,49.12 c-8.313,7.405-9.067,20.232-1.581,28.595l43.528,48.585c7.421,8.309,20.267,9.044,28.579,1.576 c8.334-7.469,9.038-20.262,1.57-28.586l-30.003-33.504l42.616-38.134l-24.82,33.721l24.279,27.107 c13.416,14.992,12.151,38.027-2.834,51.453c-10.231,9.172-24.193,11.324-36.297,7.094c0,0,0.188,93.659,0.188,193.962 c0,13.416,10.874,24.291,24.291,24.291c13.403,0,24.291-10.875,24.291-24.291c0-100.272,0-43.051,0-144.771h16.203 c0,101.646,0,44.468,0,144.771c0,7.004-1.953,13.49-5.067,19.231c4.076,3.135,9.148,5.06,14.676,5.06 c13.424,0,24.298-10.875,24.298-24.291c0-100.272,0.031-58.237,0.031-316.561C150.697,124.022,132.45,105.776,109.928,105.776z"></path> <path id="XMLID_130_" d="M79.592,91.198c6.495,3.376,13.787,5.471,21.62,5.471c7.853,0,15.145-2.095,21.659-5.477 c15.204-7.877,25.684-23.559,25.684-41.862c0-26.146-21.196-47.335-47.344-47.335c-26.144,0-47.335,21.189-47.335,47.335 C53.877,67.643,64.368,83.331,79.592,91.198z"></path> </g> </g></svg>
+      <h3>Amazing Instructor</h3>
+      <p>Our Amazing Instructors Bring Experience, Knowledge And Fun On The Table</p>
+    </div><div class="feature-box">
+ <svg class="myicon" fill="#000000" height="200px" width="200px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <path d="M386.395,139.102c-4.394-4.785-10.64-7.531-17.137-7.531h-11.945l1.421-21.792l1.764-27.056 c1.362-20.886-5.77-40.8-20.08-56.074C326.108,11.375,306.7,2.964,285.771,2.964h-59.546c-20.93,0-40.337,8.411-54.647,23.685 c-14.31,15.274-21.441,35.187-20.08,56.074l2.647,40.581l0.539,8.267h-12.966c-6.497,0-12.743,2.745-17.137,7.531 c-4.394,4.786-6.596,11.244-6.041,17.718l3.885,45.267c0.802,9.357,6.924,16.917,15.265,19.895v42.178 c0,5.633,4.566,10.199,10.199,10.199c5.633,0,10.199-4.566,10.199-10.199v-40.797h2.74c3.684,30.648,21.696,57.47,48.968,72.471 c14.468,7.957,30.333,11.935,46.204,11.935c15.868,0,31.741-3.979,46.204-11.935c13.855-7.62,25.312-18.297,33.726-30.97 c7.017-0.721,13.53-2.663,19.504-5.857c29.474-15.762,32.991-55.293,33.126-56.968c0-0.001,0-0.003,0-0.004l3.876-45.216 C392.991,150.346,390.789,143.888,386.395,139.102z M145.601,202.964c-1.498,0-2.725-1.126-2.853-2.619l-3.881-45.268 c-0.089-1.037,0.355-1.758,0.744-2.182c0.388-0.423,1.069-0.927,2.109-0.927h14.296l3.326,50.996H145.601z M171.857,81.395 c-0.991-15.197,4.197-29.686,14.609-40.8c10.411-11.113,24.533-17.233,39.762-17.233h59.546c1.321,0,2.63,0.063,3.933,0.154 l-15.8,42.132c-2.554,4.244-25.729,39.11-100.073,46.059L171.857,81.395z M331.319,216.737c-0.641,9.822-3.143,19.212-7.24,27.77 c-8.751-0.963-18.733-4.198-29.888-9.684c0.369-1.724,0.567-3.51,0.567-5.342c0-14.06-11.438-25.498-25.498-25.498 c-14.06,0-25.498,11.438-25.498,25.498c0,14.06,11.438,25.498,25.498,25.498c4.656,0,9.021-1.261,12.782-3.449 c10.469,5.392,20.329,9.199,29.547,11.396c-5.46,5.922-11.913,11.019-19.214,15.035c-22.776,12.528-49.972,12.528-72.748,0 c-22.699-12.485-37.258-35.372-38.944-61.223l-5.522-84.68c57.446-5.269,88.777-26.267,104.215-41.341 c4.128,4.734,10.026,9.094,17.645,13.029c8.233,4.253,21.935,8.725,40.798,13.319L331.319,216.737z M274.359,229.482 c0,2.812-2.288,5.1-5.1,5.1s-5.1-2.288-5.1-5.1c0-2.812,2.288-5.1,5.1-5.1S274.359,226.67,274.359,229.482z M340.143,81.394 l-0.977,14.994c-18.901-4.751-28.215-8.404-32.783-10.764c-11.122-5.746-13.632-10.499-13.699-11.958 c0.008-0.02,0.013-0.041,0.02-0.061c0.005-0.014,0.012-0.028,0.017-0.042l16.798-44.794c5.927,2.873,11.346,6.844,16.014,11.826 C335.947,51.708,341.135,66.198,340.143,81.394z M347.691,239.918c1.629-5.355,2.801-10.889,3.482-16.555h10.464 C358.564,229.66,354.111,235.858,347.691,239.918z M368.231,200.345c-0.128,1.493-1.354,2.619-2.853,2.619h-12.72l3.326-50.996 h13.275c1.04,0,1.722,0.504,2.109,0.927c0.389,0.423,0.832,1.144,0.744,2.181L368.231,200.345z"></path> </g> </g> <g> <g> <path d="M511.837,497.019l-9.862-54.436c-5.527-30.507-20.03-58.2-41.943-80.085c-21.657-21.63-48.95-36.047-78.93-41.692 c-9.24-1.74-18.691-2.622-28.089-2.622h-29.699c-2.705,0-5.299,1.075-7.212,2.987L256,381.273l-60.102-60.103 c-1.912-1.912-4.507-2.987-7.212-2.987h-29.7c-9.394,0-18.844,0.882-28.087,2.622c-0.001,0-0.001,0-0.002,0 c-29.979,5.645-57.273,20.062-78.93,41.692c-21.912,21.885-36.416,49.578-41.943,80.085l-9.862,54.437 c-0.539,2.975,0.27,6.035,2.208,8.355c1.938,2.32,4.805,3.661,7.828,3.661h491.602c3.023,0,5.89-1.341,7.828-3.661 C511.567,503.054,512.375,499.995,511.837,497.019z M263.213,402.908l64.326-64.327h25.476c1.321,0,2.642,0.02,3.963,0.06 L256,439.619l-14.749-14.749L263.213,402.908z M158.986,338.581h25.475l57.115,57.116l-14.749,14.749l-71.803-71.804 C156.345,338.6,157.666,338.581,158.986,338.581z M22.412,488.638l7.685-42.418c9.295-51.307,48.902-92.597,99.378-104.278 l119.313,119.313c0.249,0.249,0.508,0.482,0.775,0.7c3.739,3.05,9.136,3.05,12.875,0c0.267-0.218,0.525-0.451,0.775-0.7 l119.313-119.313c50.475,11.681,90.082,52.971,99.378,104.278l7.685,42.418H22.412z"></path> </g> </g> <g> <g> <path d="M147.888,284.558c-5.633,0-10.199,4.566-10.199,10.199v4.08c0,5.633,4.566,10.199,10.199,10.199 c5.633,0,10.199-4.566,10.199-10.199v-4.08C158.088,289.124,153.522,284.558,147.888,284.558z"></path> </g> </g> </g></svg>
+  <h3>  Time Support</h3>
+  <p>You Will Have Life Times Access Of The Courses & Resources. Also Contacting Instructors Any Time!</p>
+</div>
+
+<div class="feature-box">
+ <svg class="myicon" fill="#000000" height="200px" width="200px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <g> <path d="M384.267,247.983c-8.834,0-16.612,4.588-21.091,11.502c-3.951-1.907-8.423-2.951-13.113-2.951s-9.163,1.044-13.113,2.951 c-4.48-6.915-12.257-11.502-21.091-11.502c-13.851,0-25.119,11.268-25.119,25.119c0,13.851,11.268,25.119,25.119,25.119 c12.813,0,23.408-9.645,24.926-22.053c2.216-2.246,5.604-3.6,9.279-3.6c3.675,0,7.063,1.355,9.279,3.6 c1.518,12.409,12.113,22.053,24.926,22.053c13.851,0,25.119-11.268,25.119-25.119 C409.386,259.252,398.118,247.983,384.267,247.983z M315.858,282.188c-5.01,0-9.086-4.076-9.086-9.086 c0-5.01,4.076-9.086,9.086-9.086c5.01,0,9.086,4.076,9.086,9.086C324.944,278.112,320.868,282.188,315.858,282.188z M384.267,282.188c-5.01,0-9.086-4.076-9.086-9.086c0-5.01,4.076-9.086,9.086-9.086c5.01,0,9.086,4.076,9.086,9.086 C393.353,278.112,389.277,282.188,384.267,282.188z"></path> </g> </g> <g> <g> <path d="M485.634,397.631l-53.728-11.94l-10.416-15.625c-2.511-3.767-6.346-6.29-10.799-7.106 c-0.435-0.079-0.87-0.127-1.305-0.173v-20.371l4.219-3.516c7.959-6.631,13.188-15.927,14.725-26.172l11.94-79.595 c3.304-22.023-3.137-44.334-17.67-61.209c-12.225-14.196-29.109-23.272-47.418-25.805V59.324c0-18.566-15.105-33.67-33.67-33.67 H33.669C15.105,25.653,0,40.758,0,59.324v213.779c0,18.566,15.105,33.67,33.67,33.67h237.231l0.894,5.955 c1.537,10.245,6.766,19.54,14.725,26.172l4.219,3.516v20.371c-0.435,0.045-0.87,0.093-1.305,0.173 c-4.453,0.816-8.287,3.34-10.799,7.106l-10.416,15.625l-53.728,11.94c-15.523,3.451-26.365,16.968-26.365,32.87v30.729 c0,13.851,11.268,25.119,25.119,25.119h273.637c13.851,0,25.119-11.268,25.119-25.119v-30.729 C512,414.597,501.158,401.081,485.634,397.631z M213.244,470.313c-5.01,0-9.086-4.076-9.086-9.086v-30.729 c0-8.33,5.679-15.409,13.81-17.217l48.878-10.862l13.578,67.893H213.244z M238.898,68.409H136.284 c-23.281,0-42.221,18.941-42.221,42.221v68.409c0,23.281,18.941,42.221,42.221,42.221h102.614c7.37,0,14.303-1.904,20.34-5.237 c-0.427,5.657-0.24,11.39,0.618,17.109l2.228,14.85H125.879c-3.354-9.93-12.752-17.102-23.8-17.102s-20.446,7.172-23.8,17.102 H42.221c-4.427,0-8.017,3.589-8.017,8.017s3.589,8.017,8.017,8.017h36.058c3.354,9.93,12.752,17.102,23.8,17.102 s20.446-7.172,23.8-17.102h138.609l4.008,26.722H33.67c-9.725,0-17.637-7.912-17.637-17.637V59.324 c0-9.725,7.912-17.637,17.637-17.637h307.841c9.725,0,17.637,7.912,17.637,17.637v86.046h-23.712 c-20.504,0-40.008,8.221-54.317,22.692V110.63C281.119,87.35,262.178,68.409,238.898,68.409z M265.086,110.63v68.409 c0,14.44-11.748,26.188-26.188,26.188H136.284c-14.44,0-26.188-11.748-26.188-26.188V110.63c0-14.44,11.748-26.188,26.188-26.188 h102.614C253.337,84.443,265.086,96.191,265.086,110.63z M111.164,256.015c-0.009,5.002-4.08,9.071-9.085,9.071 c-5.01,0-9.086-4.076-9.086-9.086s4.076-9.086,9.086-9.086c5.005,0,9.076,4.067,9.085,9.071c0,0.005-0.001,0.011-0.001,0.015 S111.164,256.011,111.164,256.015z M289.673,182.386c11.485-13.336,28.164-20.983,45.763-20.983h29.253 c17.598,0,34.277,7.648,45.763,20.983c2.981,3.462,5.522,7.218,7.618,11.181c-16.365,14.56-38.83,22.72-51.439,26.432v-6.754 c0-2.577-1.239-4.997-3.33-6.503c-2.091-1.506-4.778-1.918-7.222-1.102c-21.265,7.088-69.065,8.005-80.488,8.122 C277.13,202.277,281.946,191.359,289.673,182.386z M287.651,310.348l-11.94-79.594c-0.048-0.319-0.075-0.637-0.117-0.956 c10.302-0.089,49.318-0.782,75.002-6.178v6.725c0,2.402,1.076,4.676,2.934,6.2c1.446,1.185,3.245,1.817,5.083,1.817 c0.524,0,1.05-0.051,1.572-0.156c1.652-0.33,36.873-7.578,63.642-28.575c1.413,6.874,1.651,14.014,0.586,21.121l-11.94,79.595 c-0.953,6.355-4.196,12.12-9.133,16.233l-34.174,28.477c-3.163,2.636-7.173,4.087-11.291,4.087h-15.629 c-4.117,0-8.128-1.452-11.291-4.087l-34.174-28.477C291.847,322.468,288.604,316.702,287.651,310.348z M291.976,378.96 c0.031-0.046,0.126-0.188,0.348-0.229c0.221-0.041,0.36,0.059,0.406,0.091l44.972,32.122l-20.892,20.892 c-0.046,0.045-0.161,0.153-0.402,0.156c-0.235-0.011-0.345-0.142-0.386-0.192l-32.929-39.515L291.976,378.96z M342.046,470.313 h-45.269l-9.622-48.109l16.55,19.86c2.973,3.567,7.338,5.735,11.977,5.945c0.249,0.012,0.497,0.017,0.746,0.017 c4.377,0,8.613-1.745,11.72-4.853l13.898-13.9V470.313z M306.772,369.147v-13.37l13.92,11.601 c6.038,5.032,13.694,7.804,21.555,7.804h15.629c7.861,0,15.516-2.772,21.555-7.804l13.92-11.601v13.37l-43.29,30.922 L306.772,369.147z M403.348,470.313h-45.269v-41.039l13.898,13.898c3.107,3.107,7.343,4.853,11.72,4.853 c0.248,0,0.497-0.005,0.746-0.017c4.639-0.211,9.004-2.377,11.977-5.945l16.55-19.86L403.348,470.313z M384.103,431.8 c-0.042,0.049-0.151,0.181-0.386,0.192c-0.238-0.004-0.357-0.111-0.402-0.156l-20.892-20.892l44.972-32.122 c0.045-0.032,0.183-0.131,0.406-0.091c0.222,0.041,0.317,0.183,0.348,0.229l8.883,13.325L384.103,431.8z M495.967,461.228 c0,5.01-4.076,9.086-9.086,9.086H419.7l13.578-67.893l48.878,10.862c8.131,1.807,13.81,8.887,13.81,17.217V461.228z"></path> </g> </g> <g> <g> <path d="M218.635,130.016l-40.737-20.369c-5.173-2.587-11.2-2.316-16.12,0.725s-7.857,8.31-7.857,14.093v40.737 c0,5.784,2.937,11.052,7.857,14.093c2.678,1.655,5.683,2.49,8.7,2.49c2.527,0,5.062-0.586,7.419-1.764l40.737-20.369 c5.649-2.825,9.158-8.503,9.158-14.819S224.284,132.841,218.635,130.016z M211.465,145.313l-40.737,20.369 c-0.099,0.05-0.267,0.134-0.519-0.023c-0.254-0.157-0.254-0.343-0.254-0.454v-40.737c0-0.111,0-0.298,0.253-0.455 c0.11-0.067,0.203-0.091,0.282-0.091c0.104,0,0.182,0.04,0.238,0.067l40.737,20.369c0.131,0.066,0.295,0.148,0.295,0.478 C211.76,145.165,211.596,145.248,211.465,145.313z"></path> </g> </g> </g></svg>
+  <h3>Video Lesson</h3>
+  <p>Recorded Version Of Lectures From Professional Instructions To Boost Your Growth.</p>
+</div>
+
+  </div>
+</section>
+ </section>  <section class="popular-section">
+    <h2>Popular <span>Courses</span></h2>
+    <div class="courses">
+      <div class="course-card">
+        <img src="photo_5798456328253982397_m (1).jpg" alt="Course 1">
+        <div class="rate">
+         <strong>⭐ 4.9</strong>
+        <span>(430 Reviews)</span>
+       <svg class="clock" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 7V12H15M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+         <span>02:33:55</span>
+        </div>
+        
+        <h4>Learn English: Beginning Grammer</h4>
+        <button>View Course</button>
+      </div>
+      <div class="course-card">
+        <img src="photo_5798456328253982396_m.jpg" alt="Course 2">
+        <div class="rate">
+         <strong>⭐ 4.9</strong>
+        <span>(430 Reviews)</span>
+       <svg class="clock" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 7V12H15M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+         <span>02:33:55</span>
+        </div>
+        <h4>Learn English: Beginning Grammer</h4>
+        <button>View Course</button>
+      </div>
+      <div class="course-card">
+        <img src="photo_5798456328253982395_m.jpg" alt="Course 3">
+        <div class="rate">
+         <strong>⭐ 4.9</strong>
+        <span>(430 Reviews)</span>
+       <svg class="clock" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 7V12H15M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+         <span>02:33:55</span>
+        </div>
+        <h4>Learn English: Beginning Grammer</h4>
+        <button>View Course</button>
+      </div>
+    </div>
+  </section>
+  <section class="section easy-start">
+    <div class="text">
+      <h2>Its easy to start <span class="hili"> <br> Learning</span></h2>
+      <p>Our Sign-In Process Lets You Start Your Learning Journey Without Much Hassle. Our Aim Is To Create A Great Learning Experience For You.</p>
+      <ul>
+        <li>Create Account</li>
+        <li>Purchase Lessons</li>
+        <li>Start Learning</li>
+      </ul>
+    </div>
+    <img src="photo_5798456328253982395_x.jpg" alt="Learning Illustration">
+  </section>
+  <section class="yellow-section">
+  <div>
+    <img src="photo_5798456328253982388_x.jpg" alt="Teacher Illustration">
+  </div>
+  <div class="leftside">
+    <h3>Get <span>Ready</span> to Started</h3>
+    <p>After a good dinner one can forgive anybody, even one’s own relations.</p>
+    <a href="#" class="order-btn">Order Now →</a>
+  </div>
+</section>
+
+<section class="mobile-section">
+  <h2>Try Learning Free <br> on <span>Mobile App</span></h2>
+  <div class="mobile-buttons">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/512px-Google_Play_Store_badge_EN.svg.png" alt="Google Play">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+  </div>
+
+<section class="black-section">
+  
+  <div class="left-text">
+    <div class="logo2">MÖNAC</div>
+    <p>speed up the skill acquisition process by finding unlimited courses that mathces your niche</p>
+   <div class="boot"> 
+    <p> musemind 2022 |all rights reserved.</p>
+   </div>
+  </div>
+  <div class="right-text">
+      <table>
+    <thead>
+      <tr>
+        <th>Company</th>
+        <th>Resources</th>
+        <th>Product</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>About Us</td>
+        <td>Blog</td>
+        <td>Pricing</td>
+      </tr>
+      <tr>
+        <td>Careers</td>
+        <td>Help Center</td>
+        <td>Enterprise</td>
+      </tr>
+      <tr>
+        <td>Press Kit</td>
+        <td>UX Research Guide</td>
+        <td>Integrare</td>
+      </tr>
+    </tbody>
+  </table>
+
+      
+    </div>
+     </section>
+</section>
+</body>
+</html>
